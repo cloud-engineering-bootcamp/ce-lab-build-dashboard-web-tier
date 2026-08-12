@@ -154,7 +154,7 @@ ce-lab-web-tier-dashboard/
         ],
         "view": "timeSeries",
         "stacked": false,
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 60,
         "yAxis": {
           "left": {
@@ -179,7 +179,7 @@ ce-lab-web-tier-dashboard/
         ],
         "view": "timeSeries",
         "stacked": false,
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300
       }
     },
@@ -195,7 +195,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/ApplicationELB", "TargetResponseTime", {"stat": "p95", "label": "P95 Latency"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300,
         "yAxis": {
           "left": {
@@ -228,7 +228,7 @@ ce-lab-web-tier-dashboard/
           [".", "UnHealthyHostCount", {"stat": "Average", "label": "Unhealthy Targets", "color": "#d13212"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 60
       }
     }
@@ -248,7 +248,7 @@ ce-lab-web-tier-dashboard/
       "width": 24,
       "height": 1,
       "properties": {
-        "markdown": "# 🌐 Web Tier Health Dashboard\n**Environment:** Production | **Region:** us-east-1 | **Last Updated:** Auto-refresh every 60s\n\n**On-Call:** [Slack #oncall](https://slack.com) | **Runbook:** [Wiki](https://wiki.company.com)"
+        "markdown": "# 🌐 Web Tier Health Dashboard\n**Environment:** Production | **Region:** eu-north-1 | **Last Updated:** Auto-refresh every 60s\n\n**On-Call:** [Slack #oncall](https://slack.com) | **Runbook:** [Wiki](https://wiki.company.com)"
       }
     },
     {
@@ -263,7 +263,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/ApplicationELB", "RequestCount", {"stat": "Sum", "period": 60}]
         ],
         "view": "singleValue",
-        "region": "us-east-1"
+        "region": "eu-north-1"
       }
     },
     {
@@ -280,7 +280,7 @@ ce-lab-web-tier-dashboard/
           [{"expression": "(m1/m2)*100", "label": "Error Rate %", "id": "e1"}]
         ],
         "view": "singleValue",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300
       }
     },
@@ -296,7 +296,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/ApplicationELB", "TargetResponseTime", {"stat": "p95"}]
         ],
         "view": "singleValue",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300,
         "setPeriodToTimeRange": true
       }
@@ -313,7 +313,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/ApplicationELB", "HealthyHostCount", {"stat": "Average"}]
         ],
         "view": "singleValue",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 60
       }
     },
@@ -339,7 +339,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/ApplicationELB", "RequestCount", {"stat": "Sum", "label": "Requests/min"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 60,
         "stat": "Sum",
         "yAxis": {
@@ -364,7 +364,7 @@ ce-lab-web-tier-dashboard/
         ],
         "view": "timeSeries",
         "stacked": true,
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300
       }
     },
@@ -382,7 +382,7 @@ ce-lab-web-tier-dashboard/
           ["...", {"stat": "p99", "label": "P99"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300,
         "yAxis": {
           "left": {
@@ -411,7 +411,7 @@ ce-lab-web-tier-dashboard/
           [".", "UnHealthyHostCount", {"stat": "Average", "color": "#d13212"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 60
       }
     },
@@ -437,7 +437,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/EC2", "CPUUtilization", {"stat": "Average"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300,
         "yAxis": {
           "left": {
@@ -465,7 +465,7 @@ ce-lab-web-tier-dashboard/
           ["CWAgent", "mem_used_percent", {"stat": "Average"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300,
         "yAxis": {
           "left": {
@@ -488,7 +488,7 @@ ce-lab-web-tier-dashboard/
           [".", "NetworkOut", {"stat": "Sum", "label": "Network Out"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300
       }
     },
@@ -504,7 +504,7 @@ ce-lab-web-tier-dashboard/
           ["CWAgent", "disk_used_percent", {"stat": "Average"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300
       }
     },
@@ -533,7 +533,7 @@ ce-lab-web-tier-dashboard/
           ["AWS/EC2", "CPUUtilization", {"stat": "Average", "yAxis": "right", "label": "CPU %"}]
         ],
         "view": "timeSeries",
-        "region": "us-east-1",
+        "region": "eu-north-1",
         "period": 300
       }
     }
@@ -618,19 +618,75 @@ aws cloudwatch list-dashboards
 Answer these in your README:
 
 1. **Why show P95 instead of average latency?**
-   - Hint: User experience vs system average
+   - P95 latency gives a better picture of user experience than average latency.
+
+     Average latency can hide problems because a small number of very slow requests may have little impact on the overall average. P95 shows the latency experienced by the slowest 5% of requests, making it easier to identify performance problems affecting real users.
 
 2. **What correlation patterns indicate problems?**
-   - Hint: High request rate + high CPU + high latency
+   - Looking at multiple metrics together can reveal the cause of a problem.
+
+     A common example is:
+
+     High Request Rate
+       ↓
+     High CPU Utilization
+       ↓
+     High P95 Latency
+       ↓
+     More Errors
+
+    This pattern could indicate that the application is receiving more traffic than the current infrastructure can handle.
+
+    Other useful patterns include:
+  
+    High CPU + high latency → application or instance may be overloaded.
+    High request rate + normal CPU + high latency → possible database, network, or downstream dependency problem.
+    Normal request rate + high errors → possible application bug or dependency failure.
+    High ALB 5xx + healthy EC2 → possible load balancer/configuration issue.
+    High target 5xx + healthy ALB → likely application/target problem.
+
+    The dashboard should therefore make it easy to view related metrics over the same time period.
 
 3. **Why group related metrics?**
-   - Hint: Faster root cause analysis
+   - Grouping related metrics makes root cause analysis faster.
+
+     Instead of searching through many unrelated graphs, an engineer can immediately see the relationship between:
+
+     Traffic
+       ↓
+      ALB
+       ↓
+      EC2
+       ↓
+     Application
+       ↓
+     Errors
+
+    For example, grouping request count, CPU, latency, and errors together makes it much easier to determine whether an increase in traffic is causing resource exhaustion and slower responses.
+
+   A well-organized dashboard reduces the time needed to identify and troubleshoot incidents.
 
 4. **How many metrics is too many on one dashboard?**
-   - Hint: Balance completeness with comprehension
+   - There is no fixed number that is always "too many." The goal is to balance completeness with comprehension.
+
+     A dashboard becomes too crowded when:
+
+     Important metrics are difficult to find.
+     Too many graphs show similar information.
+     Engineers cannot quickly identify abnormal behavior.
+     The dashboard requires excessive scrolling.
+     Unimportant metrics distract from critical signals.
+
+    For an application dashboard, a focused set of approximately 10–20 key metrics is often easier to understand than dozens of unrelated metrics.
+
+    The most important principle is:
+
+    Show the metrics needed to make decisions, not every metric available.
+
+    Additional detailed metrics can be placed on separate dashboards.
 
 5. **When would you create multiple dashboards?**
-   - Hint: Different audiences, different purposes
+   - Multiple dashboards are useful when there are different audiences or different monitoring purposes.
 
 ## Bonus Challenges
 
