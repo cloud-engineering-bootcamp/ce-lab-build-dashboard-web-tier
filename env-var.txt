@@ -1,0 +1,25 @@
+export POLICY_ARN=arn:aws:iam::203637464233:policy/CloudWatchLogsPolicy
+
+export INSTANCE_ID=i-0e9b9ed703a11b073
+
+export VPC_ID=vpc-07f871bea1bffca5f
+
+export SUBNET_IDS="subnet-0af6a5f4a9dcc607d subnet-00167b23229f5df22"
+
+export ALB_ARN=arn:aws:elasticloadbalancing:us-east-1:203637464233:loadbalancer/app/logging-lab-alb/5c828d67d52270f8
+
+export $ALB_DNS=logging-lab-alb-1433598157.us-east-1.elb.amazonaws.com
+
+export ALB_SG_ID=sg-0a7966c1f8b53bef5
+
+export INSTANCE_SG_ID=sg-0d97643726a591914
+
+export TG_ARN=arn:aws:elasticloadbalancing:us-east-1:203637464233:targetgroup/logging-lab-tg/e1a0276df7c0897c
+
+export ALB_ARN=arn:aws:elasticloadbalancing:us-east-1:203637464233:loadbalancer/app/logging-lab-alb/5c828d67d52270f8
+
+export LB_DIMENSION=app/logging-lab-alb/5c828d67d52270f8
+
+export TG_DIMENSION=targetgroup/logging-lab-tg/e1a0276df7c0897c
+
+
