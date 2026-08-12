@@ -1,0 +1,2 @@
+nohup: ignoring input
+/home/hquddus/.pyenv/versions/3.10.13/bin/python3: can't open file '/home/hquddus/Ironhack/Week6/LM6_03/ce-lab-build-dashboard-web-tier/server.py': [Errno 2] No such file or directory
